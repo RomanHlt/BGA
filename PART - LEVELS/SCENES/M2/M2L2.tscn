@@ -265,7 +265,7 @@ position = Vector2(300, 502)
 layer = 1
 
 [node name="Note3" parent="TileMapLayer2" unique_id=621934776 instance=ExtResource("7_472k6")]
-position = Vector2(1937, 1001)
+position = Vector2(1818, 1005)
 number = 2
 layer = 1
 

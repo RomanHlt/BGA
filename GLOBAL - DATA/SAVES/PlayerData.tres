@@ -4,4 +4,6 @@
 
 [resource]
 script = ExtResource("1_gqpyn")
-last_lvl = "1.2.0"
+dashUnlocked = true
+current_lvl = "2.0.0"
+last_lvl = "2.0.0"

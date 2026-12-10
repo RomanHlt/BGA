@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://cale7l1aq2glc"
+path="res://.godot/imported/mat_moulin.aseprite-d5cd20e175a83dd520c3a5792947e59c.res"
+
+[deps]
+
+source_file="res://PART - LEVELS/ASSETS/Map/3 Objects/Moulin/mat_moulin.aseprite"
+dest_files=["res://.godot/imported/mat_moulin.aseprite-d5cd20e175a83dd520c3a5792947e59c.res"]
+
+[params]
+

@@ -28,6 +28,7 @@
 [ext_resource type="Script" uid="uid://x3pf5tu4gohx" path="res://PART - LEVELS/SCENES/M2/script M2/m2l3respawnplatform.gd" id="23_0elui"]
 [ext_resource type="Texture2D" uid="uid://b40ynenk7xi6b" path="res://PART - LEVELS/ASSETS/Map/3 Objects/Pointers/3.png" id="25_f6d0n"]
 [ext_resource type="PackedScene" uid="uid://yeht3bsffd6h" path="res://PART - PLAYER/SCENES/trail.tscn" id="28_t2sex"]
+[ext_resource type="Script" uid="uid://bmeqc55cdvfc" path="res://PART - LEVELS/SCENES/M2/appel_platforme.gd" id="29_25b21"]
 
 [sub_resource type="Shader" id="Shader_wghwi"]
 
@@ -51,6 +52,9 @@ tonemap_exposure = 2.0
 glow_enabled = true
 glow_intensity = 1.1
 glow_bloom = 0.2
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t2sex"]
+size = Vector2(112, 124)
 
 [node name="Map" type="Node2D" unique_id=797941005 node_paths=PackedStringArray("player", "trail")]
 script = ExtResource("1_k1iyl")
@@ -390,4 +394,15 @@ environment = SubResource("Environment_gkebj")
 
 [node name="Trail" parent="." unique_id=568906839 instance=ExtResource("28_t2sex")]
 
+[node name="AppelPlatforme" type="Area2D" parent="." unique_id=702773121]
+position = Vector2(468, -184)
+collision_layer = 0
+collision_mask = 15
+script = ExtResource("29_25b21")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AppelPlatforme" unique_id=963213691]
+position = Vector2(68, 73)
+shape = SubResource("RectangleShape2D_t2sex")
+
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
+[connection signal="body_entered" from="AppelPlatforme" to="AppelPlatforme" method="_on_body_entered"]
