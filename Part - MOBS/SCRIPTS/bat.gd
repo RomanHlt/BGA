@@ -141,7 +141,7 @@ func _on_detection_player_body_exited(body: Node2D) -> void:
 
 
 func _on_attack_area_body_entered(body: Node2D) -> void:
-	if body.name == "Player":
+	if body.name == "Player" and not dead:
 		is_chasing =  false
 		is_attacking = true
 		body._takeDamages(1)

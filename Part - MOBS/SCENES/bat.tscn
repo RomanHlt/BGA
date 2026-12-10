@@ -1181,11 +1181,11 @@ shape = SubResource("CircleShape2D_w7jto")
 debug_color = Color(0, 0.6, 0.701961, 0.0196078)
 
 [node name="AttackArea" type="Area2D" parent="." unique_id=1997955495]
-modulate = Color(0.904563, 0.57404, 0.336438, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea" unique_id=1498634991]
 position = Vector2(0.5, 3)
 shape = SubResource("RectangleShape2D_i18kr")
+debug_color = Color(0.6753956, 0.076187216, 0.49581224, 0.41960785)
 
 [node name="TakingDamage" type="Area2D" parent="." unique_id=560394993]
 modulate = Color(0.44682, 0.739083, 0.384082, 1)
