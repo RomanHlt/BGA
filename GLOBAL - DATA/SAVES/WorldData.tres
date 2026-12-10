@@ -14,7 +14,7 @@ compo = {
 "2.0.0": [true, true, true],
 "2.1.0": [true, true, false],
 "2.2.0": [true, false, true],
-"2.3.0": [false, false, false],
+"2.3.0": [false, false, true],
 "2.4.0": [false, false, false],
 "2.9.9": [false, false, false]
 }
@@ -29,6 +29,6 @@ access = {
 "2.1.0": true,
 "2.2.0": true,
 "2.3.0": true,
-"2.4.0": false,
+"2.4.0": true,
 "2.9.9": false
 }
